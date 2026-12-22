@@ -1,0 +1,6 @@
+SQLite 3.50.4 | foreign_keys = 1 (1 이면 켜짐)
+
+category  행 수: 10 | PK: id | FK: 없음
+member    행 수: 10 | PK: id | FK: 없음
+book      행 수: 12 | PK: id | FK: category_id -> category.id
+rental    행 수: 14 | PK: id | FK: book_id -> book.id, member_id -> member.id

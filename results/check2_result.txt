@@ -1,0 +1,5 @@
+SQLite 3.53.1 | foreign_keys = 1 (1 이면 켜짐)
+
+### 확인 2. 대여 기록이 남아 있는 회원(1번) 삭제하기 → FK 가 막아야 함
+DELETE FROM member WHERE id = 1;
+[에러] IntegrityError: FOREIGN KEY constraint failed

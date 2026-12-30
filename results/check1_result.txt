@@ -1,4 +1,4 @@
-SQLite 3.53.1 | foreign_keys = 1 (1 이면 켜짐)
+SQLite 3.50.4 | foreign_keys = 1 (1 이면 켜짐)
 
 ### 확인 1. 없는 회원(999번)으로 대여 기록 넣기 → FK 가 막아야 함
 INSERT INTO rental (id, member_id, book_id, rented_at, due_at, returned_at, status) VALUES (99, 999, 1, '2026-12-22', '2027-01-05', NULL, 'RENTED');
